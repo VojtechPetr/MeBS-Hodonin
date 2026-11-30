@@ -7,6 +7,11 @@ backend:
   base_url: 'https://mebs-hodonin-oauth.vercel.app'
   auth_endpoint: 'auth'
 
+slug:
+  encoding: 'ascii'
+  clean_accents: true
+  sanitize_replacement: '-'
+
 media_folder: 'public/assets/images'
 public_folder: 'src/assets/images'
 

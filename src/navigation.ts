@@ -64,8 +64,8 @@ export const headerData = {
           href: getBlogPermalink(),
         },
         {
-          text: 'Oznámení o přerušení dodávek tepla a teplé vody',
-          href: getPermalink('oznameni-odstavka18', 'post'),
+          text: 'Oznámení o ukončení provozu pokladny',
+          href: getPermalink('ukonceni-pokladny', 'post'),
         },
         {
           text: 'Termíny shromáždění PROFI PŘEDSEDA',
